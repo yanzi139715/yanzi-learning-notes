@@ -20,3 +20,9 @@ pnpm verify
 ```
 
 公开文章只存放在 `content/notes/`。它不会连接或读取私人 learning 仓库。
+
+## 授权
+
+自有代码采用 [MIT + NO CLAUDE（MITNC-1.0）](./LICENSE)，不向 Anthropic 及协议列明的关联方授权。
+
+学习笔记（含文章内的示例）、文档、图片等非代码内容不在授权范围内。自有作品保留全部权利，第三方内容沿用原授权。
